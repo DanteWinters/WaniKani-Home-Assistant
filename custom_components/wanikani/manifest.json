@@ -1,0 +1,14 @@
+{
+  "domain": "wanikani",
+  "name": "WaniKani",
+  "categories": ["productivity_information"],
+  "codeowners": ["@DanteWinters"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http"],
+  "documentation": "https://github.com/DanteWinters/WaniKani-Home-Assistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/DanteWinters/WaniKani-Home-Assistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

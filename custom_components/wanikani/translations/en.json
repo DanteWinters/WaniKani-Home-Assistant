@@ -1,0 +1,42 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WaniKani",
+        "description": "Paste a WaniKani API token. Create one at wanikani.com → Settings → API Tokens; the default read-only permissions are enough.",
+        "data": { "api_token": "API token" }
+      },
+      "reauth_confirm": {
+        "title": "WaniKani token stopped working",
+        "description": "WaniKani rejected the saved API token. Paste a new one for the same account.",
+        "data": { "api_token": "API token" }
+      }
+    },
+    "error": {
+      "invalid_auth": "WaniKani rejected this token.",
+      "cannot_connect": "Could not reach WaniKani. Try again in a minute."
+    },
+    "abort": {
+      "already_configured": "This WaniKani account is already set up.",
+      "reauth_successful": "The new token works.",
+      "wrong_account": "That token belongs to a different WaniKani account."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "level": { "name": "Level" },
+      "level_progress": { "name": "Level progress" },
+      "lessons": { "name": "Lessons" },
+      "reviews": { "name": "Reviews" },
+      "next_reviews": { "name": "Next reviews" },
+      "my_level_kanji": { "name": "My level kanji" },
+      "any_level_kanji": { "name": "Any level kanji" }
+    }
+  },
+  "services": {
+    "refresh": {
+      "name": "Refresh",
+      "description": "Fetch your level, lessons, reviews and the kanji of the day from WaniKani now."
+    }
+  }
+}
